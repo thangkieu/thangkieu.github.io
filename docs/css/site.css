@@ -173,7 +173,7 @@ img { display: block; max-width: 100%; }
 .polaroid:nth-child(odd) { transform: rotate(-2deg); }
 .polaroid:nth-child(even) { transform: rotate(2deg); }
 .polaroid .shot {
-  width: 140px; aspect-ratio: 4 / 5; border-radius: 6px; background: var(--slot);
+  width: 140px; height: auto; aspect-ratio: 4 / 5; border-radius: 6px; background: var(--slot);
   object-fit: cover;
 }
 
