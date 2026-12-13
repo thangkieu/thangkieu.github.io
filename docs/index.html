@@ -1,465 +1,161 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <link rel="icon" href="/favicon.ico?v=2" />
-    <meta name="title" content="Thang Kieu - Front-end Developer" />
-    <meta
-      name="description"
-      content="Meticulous Frontend developer with more than 6 years experience, strong at HTML, CSS, JavaScript Fundamental and passion for responsive and mobile first approach."
-    />
-    <meta
-      name="keywords"
-      content="Front-end Developer, ReactJS Developer, Figma - Front-end Developer, JavaScript, CSS, HTML, Redux, Redux Saga"
-    />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Thang Kieu (Jay), front-end engineer</title>
+    <meta name="description" content="Front-end engineer in Singapore. By day I build interfaces people enjoy using. By night I make small, private tools that keep my own life calm." />
     <meta name="robots" content="index, follow" />
-    <meta property="og:title" content="Thang Kieu Front-end Developer" />
-    <meta property="og:url" content="https://www.becalm.icu/me" />
-    <meta property="og:image" content="./assets/screenshot.png" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
-      integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
+    <meta name="theme-color" content="#DDF0FF" />
+    <link rel="canonical" href="https://me.purrspective.uk/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Thang Kieu (Jay), front-end engineer" />
+    <meta property="og:description" content="Front-end engineer in Singapore, making small, private tools on the side." />
+    <meta property="og:url" content="https://me.purrspective.uk/" />
+    <meta property="og:image" content="https://me.purrspective.uk/assets/me.png" />
+    <link rel="icon" href="/favicon.ico?v=3" />
+    <script>
+      // Set the theme before the page paints, so it doesn't flash.
+      (function () {
+        try {
+          var t = localStorage.getItem("theme");
+          if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          document.documentElement.setAttribute("data-theme", t);
+        } catch (e) {}
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Display:wght@400;600&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="css/main.css" />
-    <title>Me</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
     <script>
-      !(function (e, t, a, n, g) {
-        (e[n] = e[n] || []),
-          e[n].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
-        var m = t.getElementsByTagName(a)[0],
-          r = t.createElement(a);
-        (r.async = !0),
-          (r.src = "https://www.googletagmanager.com/gtm.js?id=GTM-MTD5R5S"),
-          m.parentNode.insertBefore(r, m);
+      !(function (e, t, a, n) {
+        (e[n] = e[n] || []), e[n].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+        var m = t.getElementsByTagName(a)[0], r = t.createElement(a);
+        (r.async = !0), (r.src = "https://www.googletagmanager.com/gtm.js?id=GTM-MTD5R5S"), m.parentNode.insertBefore(r, m);
       })(window, document, "script", "dataLayer");
     </script>
   </head>
   <body>
-    <noscript
-      ><iframe
-        src="https://www.googletagmanager.com/ns.html?id=GTM-MTD5R5S"
-        height="0"
-        width="0"
-        style="display: none; visibility: hidden"
-      ></iframe
-    ></noscript>
-    <header>
-      <nav class="container">
-        <ul class="nav-list inline-list">
-          <li><span class="nav-item">👨‍🎓</span></li>
-          <li>
-            <a class="nav-item" target="_blank" href="./assets/resume.pdf"
-              >resume.</a
-            >
-          </li>
-        </ul>
-      </nav>
-    </header>
-    <section class="section-myinfo">
-      <div class="container profile-row">
-        <div class="row">
-          <div class="col col-sm-6">
-            <img src="./assets/who-am-i.svg" alt="Who Am I" height="80" />
-            <h2 class="profile-name">Kieu Quoc Thang</h2>
-            <ul class="list-no-type">
-              <li>🖥 Front-end Developer</li>
-              <li>🇻🇳 Born in Vietnam on 15th May 1991</li>
-              <li>🇸🇬 Working in Singapore</li>
-              <li>‍🎓 University of Information Technology VNU-HCM</li>
-              <li>
-                💪🏼 Meticulous Frontend developer with more than
-                <strong>6 years</strong> experience, strong at HTML, CSS,
-                JavaScript Fundamental and passion for responsive and mobile
-                first approach. More than 4 years working with ReactJS
-              </li>
-              <li class="text-with-icon">
-                <img class="icon" src="./assets/figma.svg" alt="Figma" />
-                Comfortable using Figma to create wireframes
-              </li>
-              <li>
-                🌅 Passionate in Responsive Web Design, some achievements
-                <a target="_blank" href="https://www.vib.com.vn/en/home">VIB</a>
-                and <a target="_blank" href="https://tiki.vn/">Tiki.vn</a>
-              </li>
-            </ul>
-            <hr />
-            <ul class="social-list inline-list">
-              <li>looking for me? 👉</li>
-              <li>
-                <a href="mailto:kqthang1505@gmail.com"
-                  ><img src="./assets/gmail.svg" alt="Gmail" height="20"
-                /></a>
-              </li>
-              <li>
-                <a
-                  target="_blank"
-                  rel="noopener noreferer"
-                  href="https://github.com/thangkieu"
-                  ><img src="./assets/github.svg" alt="github" height="20"
-                /></a>
-              </li>
-              <li>
-                <a
-                  target="_blank"
-                  rel="noopener noreferer"
-                  href="https://t.me/thangkieu"
-                  ><img src="./assets/telegram.svg" alt="telegram" height="20"
-                /></a>
-              </li>
-              <li>
-                <a
-                  target="_blank"
-                  rel="noopener noreferer"
-                  href="https://www.figma.com/file/MUFTzEgJopLKQfIrIOByZl/G%C3%A1nh-H%C3%A0ng-Rong---Mockup?node-id&#x3D;3%3A13195"
-                  ><img src="./assets/figma.svg" alt="figma" height="20"
-                /></a>
-              </li>
-            </ul>
-          </div>
-          <div class="col col-sm-6 profile-img-wrapper">
-            <img class="profile-img" src="./assets/me.png" alt="Thang Kieu" />
-          </div>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MTD5R5S" height="0" width="0" style="display: none; visibility: hidden"></iframe></noscript>
+    <div class="page">
+      <div class="wrap">
+        <header class="topbar">
+          <a class="logo" href="/" aria-label="Thang Kieu, home">tk.</a>
+          <nav class="controls" aria-label="Site">
+            <a class="nav-link" href="#projects" data-i18n="navProjects">Projects</a>
+            <a class="nav-link" href="#photos" data-i18n="navPhotos">Photos</a>
+            <div class="lang" role="group" aria-label="Language">
+              <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+              <button type="button" data-lang="vi" aria-pressed="false" lang="vi">VI</button>
+            </div>
+            <button type="button" class="theme-btn" aria-label="Switch to dark theme" title="Switch to dark theme">
+              <svg class="moon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
+              <svg class="sun" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+            </button>
+          </nav>
+        </header>
+
+        <div class="layout">
+          <aside class="aside">
+            <section class="hero card" aria-labelledby="name">
+              <div class="hero-top">
+                <img class="avatar" src="assets/me.png" alt="" width="104" height="104" />
+                <span class="greet" data-i18n="hi">Hi, I'm Jay</span>
+              </div>
+              <h1 id="name"><span data-i18n="name1">Thang</span><br /><span data-i18n="name2">Kieu</span></h1>
+              <p data-i18n="bio">Front-end engineer in Singapore. By day I build interfaces people enjoy using. By night I make small, private tools that keep my own life calm.</p>
+            </section>
+
+            <section class="now card">
+              <span class="label" data-i18n="nowLabel">NOW ↘</span>
+              <p data-i18n="now1">Front-end at GovTech Singapore, AIBots team</p>
+              <p data-i18n="now2">Tinkering with tiny apps on Cloudflare Workers</p>
+            </section>
+
+            <nav class="links" aria-label="Links">
+              <a class="tile github" href="https://github.com/thangkieu" target="_blank" rel="noopener">
+                <span class="icons"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"></path></svg><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg></span><span class="name">GitHub</span>
+              </a>
+              <a class="tile telegram" href="https://t.me/thangkieu" target="_blank" rel="noopener">
+                <span class="icons"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4z"></path><path d="M22 2 11 13"></path></svg><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg></span><span class="name">Telegram</span>
+              </a>
+              <a class="tile email" href="mailto:kqthang1505@gmail.com">
+                <span class="icons"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg></span><span class="name">Email</span>
+              </a>
+              <a class="tile cv" href="assets/resume.pdf" download>
+                <span class="icons"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"></path><path d="M14 3v5h5M12 12v6m-3-3 3 3 3-3"></path></svg><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14m-6-6 6 6 6-6"></path></svg></span><span class="name" data-i18n="resume">CV</span>
+              </a>
+            </nav>
+          </aside>
+
+          <main class="main">
+            <section class="section" id="projects" aria-labelledby="projects-title">
+              <h2 id="projects-title" data-i18n="built">Little things I've made</h2>
+              <div class="projects">
+          <article class="project">
+            <div class="head">
+              <span class="num n1">01</span>
+              <a class="code-link" href="https://github.com/thangkieu/markdown-preview" target="_blank" rel="noopener" data-i18n="code">Code ↗</a>
+            </div>
+            <h3>Markdown Preview</h3>
+            <p class="desc" data-i18n="d1">Paste markdown, edit it like a Notion page, and copy it back out as clean markdown. Nothing leaves your browser.</p>
+            <p class="tags">React 19 / Tiptap / IndexedDB</p>
+          </article>
+          <article class="project">
+            <div class="head">
+              <span class="num n2">02</span>
+              <span class="private"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg><span data-i18n="private">PRIVATE</span></span>
+            </div>
+            <h3 data-i18n="p2">Encrypted messenger</h3>
+            <p class="desc" data-i18n="d2">A private one-to-one chat. End-to-end encrypted, joined by invite link, and every message disappears after 24 hours.</p>
+            <p class="tags">Web Crypto / Durable Objects / PWA</p>
+          </article>
+          <article class="project">
+            <div class="head">
+              <span class="num n3">03</span>
+              <span class="private"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg><span data-i18n="private">PRIVATE</span></span>
+            </div>
+            <h3 data-i18n="p3">Daily highlights bot</h3>
+            <p class="desc" data-i18n="d3">Sends me a few book highlights on Telegram every day, with spaced repetition. My own little Readwise.</p>
+            <p class="tags">Workers / R2 / Telegram API</p>
+          </article>
+          <article class="project">
+            <div class="head">
+              <span class="num n4">04</span>
+              <span class="private"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg><span data-i18n="private">PRIVATE</span></span>
+            </div>
+            <h3 data-i18n="p4">Lunar vegetarian reminder</h3>
+            <p class="desc" data-i18n="d4">Reminds me the evening before each vegetarian day on the Vietnamese lunar calendar, by Telegram or email.</p>
+            <p class="tags" data-i18n="tags4">Lunar calendar / Workers / Email</p>
+          </article>
+              </div>
+            </section>
+
+            <section class="section" id="photos" aria-labelledby="photos-title">
+              <h2 id="photos-title" data-i18n="lens">Through my lens</h2>
+              <!-- To add a photo: put it in docs/assets/photos/ and replace a
+                   <div class="shot" ...> with <img class="shot" src="assets/photos/NAME.jpg" alt="what it shows" loading="lazy" /> -->
+              <ul class="photos">
+          <li class="polaroid"><div class="shot" role="img" aria-label="Photo 1 coming soon"></div></li>
+          <li class="polaroid"><div class="shot" role="img" aria-label="Photo 2 coming soon"></div></li>
+          <li class="polaroid"><div class="shot" role="img" aria-label="Photo 3 coming soon"></div></li>
+          <li class="polaroid"><div class="shot" role="img" aria-label="Photo 4 coming soon"></div></li>
+          <li class="polaroid"><div class="shot" role="img" aria-label="Photo 5 coming soon"></div></li>
+              </ul>
+            </section>
+          </main>
         </div>
+
+        <footer class="footer">
+          <a class="hi" href="mailto:kqthang1505@gmail.com" data-i18n="sayhi">Say hi ↗</a>
+          <div class="meta">
+            <p class="small" data-i18n="earlier">Earlier: Tiki.vn, 2359Media, NauStudio, Thi Kệ</p>
+            <p class="small copy">© 2026 Thang Kieu</p>
+          </div>
+        </footer>
       </div>
-    </section>
-    <main>
-      <section class="section-experience">
-        <div class="container experience-row">
-          <div class="experience-left">
-            <article class="experience-item">
-              <h2 class="company" style="color: #f6941e">2359Media Vietnam</h2>
-              <small class="duration">Sep 2017 - Apr 2019</small>
-              <h4 class="job-title">Front-End Engineer</h4>
-              <p class="description">
-                I worked on chatbot product - Botbot.AI. It is a productivity
-                solution that drives productivity, enhances customer experience,
-                maximizes human potential and elevates employee engagement
-                through automating conversations. My Front-End team was building
-                dashboards as well as a chat window to bring our automating
-                conversations to customers.
-              </p>
-              <ul class="highlight-list"></ul>
-              <div class="company-logo" style="color: #f6941e">
-                <img src="./assets/2359.png" alt="2359" />
-                <span class="bar"></span>
-              </div>
-            </article>
-            <article class="experience-item">
-              <h2 class="company" style="color: #ffd9e3">NauStudio</h2>
-              <small class="duration">Apr 2014 - May 2016</small>
-              <h4 class="job-title">Front-End Engineer</h4>
-              <p class="description">
-                In Nau Studio, I worked with my team to deliver great
-                experiences to users of mobile applications and websites. The
-                aim was to make things easier for them, help their brands grow,
-                and transform businesses in the digital world.
-              </p>
-              <ul class="highlight-list"></ul>
-              <div class="company-logo" style="color: #ffd9e3">
-                <img src="./assets/nau.png" alt="2359" />
-                <span class="bar"></span>
-              </div>
-            </article>
-          </div>
-          <div class="experience-right">
-            <article class="experience-item">
-              <h2 class="company" style="color: #f6941e">
-                2359Media Singapore
-              </h2>
-              <small class="duration">April 2019 - On going</small>
-              <h4 class="job-title">Front-End Engineer</h4>
-              <p class="description">
-                2359 is an award-winning full-service consultancy that operates
-                at the intersection of Design, Technology, Innovation, and
-                Business. Besides working as a Front-End Engineer, I have the
-                opportunity to work on UI projects.
-              </p>
-              <ul class="highlight-list"></ul>
-              <div class="company-logo" style="color: #f6941e">
-                <img src="./assets/2359.png" alt="2359" />
-                <span class="bar"></span>
-              </div>
-            </article>
-            <article class="experience-item">
-              <h2 class="company" style="color: #1ba8ff">Tiki.vn</h2>
-              <small class="duration">May 2016 - Sep 2017</small>
-              <h4 class="job-title">Front-End Engineer</h4>
-              <p class="description">
-                Tiki Corporation is one of the biggest E-commerce companies in
-                Vietnam. As a Front-End Engineer, I worked on the mobile version
-                of its website.
-              </p>
-              <ul class="highlight-list"></ul>
-              <div class="company-logo" style="color: #1ba8ff">
-                <img src="./assets/tiki.png" alt="2359" />
-                <span class="bar"></span>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-      <section class="section-skills">
-        <div class="container">
-          <ul class="inline-list skill-list">
-            <li style="color: #17a9d3">
-              <div class="skill-state">
-                <div class="wave-wrapper" style="height: 80%">
-                  <svg
-                    width="301"
-                    height="101"
-                    viewBox="0 0 301 101"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M49.6697 0.0947333C24.6697 0.25218 18.4204 8.09473 0.360352 8.09473V100.801H300.36V8.09473C279.331 8.09473 274.504 0.0947364 249.67 0.0947333C224.627 0.0947301 218.42 8.09473 200.36 8.09473C179.177 8.09473 174.35 0.0947333 149.67 0.0947333C124.665 0.0947333 118.726 8.09473 100.36 8.09473C80.8678 8.09473 74.7397 -0.070645 49.6697 0.0947333Z"
-                      fill="currentColor"
-                    ></path>
-                  </svg>
-                </div>
-                <img src="./assets/react.svg" alt="React" />
-              </div>
-              <h4 class="skill-name">React</h4>
-            </li>
-            <li style="color: #764abc">
-              <div class="skill-state">
-                <div class="wave-wrapper" style="height: 60%">
-                  <svg
-                    width="301"
-                    height="101"
-                    viewBox="0 0 301 101"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M49.6697 0.0947333C24.6697 0.25218 18.4204 8.09473 0.360352 8.09473V100.801H300.36V8.09473C279.331 8.09473 274.504 0.0947364 249.67 0.0947333C224.627 0.0947301 218.42 8.09473 200.36 8.09473C179.177 8.09473 174.35 0.0947333 149.67 0.0947333C124.665 0.0947333 118.726 8.09473 100.36 8.09473C80.8678 8.09473 74.7397 -0.070645 49.6697 0.0947333Z"
-                      fill="currentColor"
-                    ></path>
-                  </svg>
-                </div>
-                <img src="./assets/redux.svg" alt="React" />
-              </div>
-              <h4 class="skill-name">Redux</h4>
-            </li>
-            <li style="color: #cf649a">
-              <div class="skill-state">
-                <div class="wave-wrapper" style="height: 80%">
-                  <svg
-                    width="301"
-                    height="101"
-                    viewBox="0 0 301 101"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M49.6697 0.0947333C24.6697 0.25218 18.4204 8.09473 0.360352 8.09473V100.801H300.36V8.09473C279.331 8.09473 274.504 0.0947364 249.67 0.0947333C224.627 0.0947301 218.42 8.09473 200.36 8.09473C179.177 8.09473 174.35 0.0947333 149.67 0.0947333C124.665 0.0947333 118.726 8.09473 100.36 8.09473C80.8678 8.09473 74.7397 -0.070645 49.6697 0.0947333Z"
-                      fill="currentColor"
-                    ></path>
-                  </svg>
-                </div>
-                <img src="./assets/sass.svg" alt="React" />
-              </div>
-              <h4 class="skill-name">Sass</h4>
-            </li>
-            <li style="color: #337fd2">
-              <div class="skill-state">
-                <div class="wave-wrapper" style="height: 70%">
-                  <svg
-                    width="301"
-                    height="101"
-                    viewBox="0 0 301 101"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M49.6697 0.0947333C24.6697 0.25218 18.4204 8.09473 0.360352 8.09473V100.801H300.36V8.09473C279.331 8.09473 274.504 0.0947364 249.67 0.0947333C224.627 0.0947301 218.42 8.09473 200.36 8.09473C179.177 8.09473 174.35 0.0947333 149.67 0.0947333C124.665 0.0947333 118.726 8.09473 100.36 8.09473C80.8678 8.09473 74.7397 -0.070645 49.6697 0.0947333Z"
-                      fill="currentColor"
-                    ></path>
-                  </svg>
-                </div>
-                <img src="./assets/ts.svg" alt="React" />
-              </div>
-              <h4 class="skill-name">TypeScript</h4>
-            </li>
-            <li style="color: #41479b">
-              <div class="skill-state">
-                <div class="wave-wrapper" style="height: 60%">
-                  <svg
-                    width="301"
-                    height="101"
-                    viewBox="0 0 301 101"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M49.6697 0.0947333C24.6697 0.25218 18.4204 8.09473 0.360352 8.09473V100.801H300.36V8.09473C279.331 8.09473 274.504 0.0947364 249.67 0.0947333C224.627 0.0947301 218.42 8.09473 200.36 8.09473C179.177 8.09473 174.35 0.0947333 149.67 0.0947333C124.665 0.0947333 118.726 8.09473 100.36 8.09473C80.8678 8.09473 74.7397 -0.070645 49.6697 0.0947333Z"
-                      fill="currentColor"
-                    ></path>
-                  </svg>
-                </div>
-                <img src="./assets/united-kingdom.svg" alt="React" />
-              </div>
-              <h4 class="skill-name">English</h4>
-            </li>
-          </ul>
-        </div>
-      </section>
-      <section class="section-freelance">
-        <div class="container freelance-list">
-          <div class="row">
-            <div class="col col-sm-6 col-md-4">
-              <div class="freelance-project">
-                <div class="company-logo" style="color: #e8fdff">
-                  <img src="./assets/TIIM.png" alt="Triip.me" />
-                  <span class="bar" style="border-color: #46c2cb"></span>
-                </div>
-                <h2 class="project-title" style="color: #46c2cb">
-                  <a target="_blank" href="https://www.triip.me/">Triip.me</a>
-                </h2>
-                <p class="project-role">Front-End developer</p>
-                <p class="project-description">
-                  Travel platform to help travellers and local tour guides
-                  connect and make awesome trips with special local foods and
-                  places; https://www.triip.me/
-                </p>
-                <ul class="project-tech">
-                  <li>Templating (Handlebars)</li>
-                  <li>CSS processor (SASS)</li>
-                  <li>Gulp</li>
-                </ul>
-              </div>
-            </div>
-            <div class="col col-sm-6 col-md-4">
-              <div class="freelance-project">
-                <div class="company-logo" style="color: #f40">
-                  <img src="./assets/divui.png" alt="divui.com" />
-                  <span class="bar" style="border-color: #f40"></span>
-                </div>
-                <h2 class="project-title" style="color: #f40">
-                  <a target="_blank" href="https://divui.com/">divui.com</a>
-                </h2>
-                <p class="project-role">Front-End developer</p>
-                <p class="project-description">
-                  Converting UI from Sketch to HTML &amp; CSS
-                </p>
-                <ul class="project-tech">
-                  <li>Templating (Handlebars)</li>
-                  <li>CSS processor (SASS)</li>
-                  <li>Gulp</li>
-                </ul>
-              </div>
-            </div>
-            <div class="col col-sm-6 col-md-4">
-              <div class="freelance-project">
-                <div class="company-logo" style="color: #fff">
-                  <img src="./assets/annam.png" alt="AnNam Funiture" />
-                  <span class="bar" style="border-color: #333"></span>
-                </div>
-                <h2 class="project-title" style="color: #333">
-                  <a
-                    target="_blank"
-                    href="https://www.behance.net/gallery/66949699/Annam-Funiture"
-                    >AnNam Funiture</a
-                  >
-                </h2>
-                <p class="project-role">Front-End developer</p>
-                <p class="project-description">
-                  Converting UI from Sketch to HTML &amp; CSS
-                </p>
-                <ul class="project-tech">
-                  <li>Templating (Handlebars)</li>
-                  <li>CSS processor (SASS)</li>
-                  <li>Gulp</li>
-                </ul>
-              </div>
-            </div>
-            <div class="col col-sm-6 col-md-4">
-              <div class="freelance-project">
-                <div class="company-logo" style="color: #fff">
-                  <img src="./assets/chrome-web-store.png" alt="Thi Kệ" />
-                  <span class="bar" style="border-color: #333"></span>
-                </div>
-                <h2 class="project-title" style="color: #333">
-                  <a
-                    target="_blank"
-                    href="https://chrome.google.com/webstore/detail/thi-k%E1%BB%87/ddpdipnedfpfeljkgclbocgkcmllfpph"
-                    >Thi Kệ</a
-                  >
-                </h2>
-                <p class="project-role">Chrome Extension</p>
-                <p class="project-description">
-                  An extension of chrome to replace the start page which has
-                  random poetry of Thích Nhất Hạnh Zen master and other helpers
-                </p>
-                <ul class="project-tech">
-                  <li>ReactJS</li>
-                  <li>Strapi (CMS)</li>
-                </ul>
-              </div>
-            </div>
-            <div class="col col-sm-6 col-md-4">
-              <div class="freelance-project">
-                <div class="company-logo" style="color: #fff">
-                  <span class="company-letter" style="color: #0d6efd">R</span>
-                  <span class="bar" style="border-color: #0d6efd"></span>
-                </div>
-                <h2 class="project-title" style="color: #0d6efd">
-                  <a target="_blank" href="https://thangkieu.github.io/recipes/"
-                    >Recipes - side project</a
-                  >
-                </h2>
-                <p class="project-role">Full Stack - Angular + Firebase</p>
-                <p class="project-description">
-                  A side project which was implementing using Angular + Firebase
-                </p>
-                <ul class="project-tech">
-                  <li>Angular (latest)</li>
-                  <li>Firestore + Firebase Authentication</li>
-                </ul>
-              </div>
-            </div>
-            <!-- <div class="col col-sm-6 col-md-4">
-              <div class="freelance-project">
-                <div class="company-logo" style="color: #fff">
-                  <span class="company-letter" style="color: #764abc">E</span>
-                  <span class="bar" style="border-color: #764abc"></span>
-                </div>
-                <h2 class="project-title" style="color: #764abc">
-                  <a
-                    target="_blank"
-                    href="https://thangkieu.github.io/edm-design/"
-                    >EDM Design - side project</a
-                  >
-                </h2>
-                <p class="project-role">React, Recoil</p>
-                <p class="project-description">Email template design</p>
-                <ul class="project-tech">
-                  <li>React</li>
-                  <li>Recoil</li>
-                  <li>Typescript</li>
-                </ul>
-              </div>
-            </div> -->
-          </div>
-        </div>
-      </section>
-      <footer>
-        <div class="container">
-          All rights reserved. Created with ❤️ by <strong>me</strong>.
-        </div>
-      </footer>
-    </main>
-    <script src="js/index.js"></script>
+    </div>
+    <script src="js/site.js"></script>
   </body>
 </html>
