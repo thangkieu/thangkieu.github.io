@@ -27,7 +27,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/site.css?v=3" />
     <script>
       !(function (e, t, a, n) {
         (e[n] = e[n] || []), e[n].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
@@ -44,6 +44,7 @@
           <a class="logo" href="/" aria-label="Thang Kieu, home">tk.</a>
           <nav class="controls" aria-label="Site">
             <a class="nav-link" href="#projects" data-i18n="navProjects">Projects</a>
+            <a class="nav-link" href="#volunteering" data-i18n="navVolunteer">Volunteering</a>
             <a class="nav-link" href="#photos" data-i18n="navPhotos">Photos</a>
             <div class="lang" role="group" aria-label="Language">
               <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
@@ -132,15 +133,38 @@
               </div>
             </section>
 
+            <section class="section" id="volunteering" aria-labelledby="volunteering-title">
+              <h2 id="volunteering-title" data-i18n="volTitle">Volunteering</h2>
+              <div class="volunteer">
+                <article class="vol garden">
+                  <span class="tag" data-i18n="volTag1">Community garden</span>
+                  <h3>Sky Garden @ Jurong Central Zone D</h3>
+                  <p class="desc" data-i18n="vol1">A community garden in Jurong where I help look after the plants with other volunteers. Time with soil and leaves is my favourite way to switch off from screens.</p>
+                  <!-- Sky Garden photos: put 480x640 (3:4) JPEGs in docs/assets/photos/ and replace each <div class="pic"> with
+                       <img class="pic" src="assets/photos/NAME.jpg" alt="what it shows" width="480" height="640" loading="lazy" /> -->
+                  <div class="pics">
+                    <div class="pic" role="img" aria-label="Sky Garden photo coming soon"></div>
+                    <div class="pic" role="img" aria-label="Sky Garden photo coming soon"></div>
+                    <div class="pic" role="img" aria-label="Sky Garden photo coming soon"></div>
+                  </div>
+                </article>
+                <article class="vol meals">
+                  <span class="tag" data-i18n="volTag2">Community meals</span>
+                  <h3>Meals on Wheels</h3>
+                  <p class="desc" data-i18n="vol2">I volunteer with Meals on Wheels, which brings meals to people who find it hard to get out and about.</p>
+                </article>
+              </div>
+            </section>
+
             <section class="section" id="photos" aria-labelledby="photos-title">
               <h2 id="photos-title" data-i18n="lens">Through my lens</h2>
-              <!-- Photos are 480x600 JPEGs in docs/assets/photos, with their alt text in js/site.js (alt1 to alt5). -->
+              <!-- Photos are 480x640 (3:4) JPEGs in docs/assets/photos, with their alt text in js/site.js (alt1 to alt5). -->
               <ul class="photos">
-          <li class="polaroid"><img class="shot" src="assets/photos/daisies.jpg" alt="White daisies in a garden bed" data-i18n-alt="alt1" width="480" height="600" loading="lazy" decoding="async" /></li>
-          <li class="polaroid"><img class="shot" src="assets/photos/taipei-101.jpg" alt="Taipei 101 seen between trees through a round metal arch" data-i18n-alt="alt2" width="480" height="600" loading="lazy" decoding="async" /></li>
-          <li class="polaroid"><img class="shot" src="assets/photos/bus-stop-at-night.jpg" alt="A lit bus stop at night with one person waiting on the bench" data-i18n-alt="alt3" width="480" height="600" loading="lazy" decoding="async" /></li>
-          <li class="polaroid"><img class="shot" src="assets/photos/supertrees.jpg" alt="The Supertrees at Gardens by the Bay lit up red at night" data-i18n-alt="alt4" width="480" height="600" loading="lazy" decoding="async" /></li>
-          <li class="polaroid"><img class="shot" src="assets/photos/misty-street-at-night.jpg" alt="A quiet, misty street at night under street lights" data-i18n-alt="alt5" width="480" height="600" loading="lazy" decoding="async" /></li>
+          <li class="polaroid"><img class="shot" src="assets/photos/daisies.jpg" alt="White daisies in a garden bed" data-i18n-alt="alt1" width="480" height="640" loading="lazy" decoding="async" /></li>
+          <li class="polaroid"><img class="shot" src="assets/photos/taipei-101.jpg" alt="Taipei 101 seen between trees through a round metal arch" data-i18n-alt="alt2" width="480" height="640" loading="lazy" decoding="async" /></li>
+          <li class="polaroid"><img class="shot" src="assets/photos/bus-stop-at-night.jpg" alt="A lit bus stop at night with one person waiting on the bench" data-i18n-alt="alt3" width="480" height="640" loading="lazy" decoding="async" /></li>
+          <li class="polaroid"><img class="shot" src="assets/photos/supertrees.jpg" alt="The Supertrees at Gardens by the Bay lit up red at night" data-i18n-alt="alt4" width="480" height="640" loading="lazy" decoding="async" /></li>
+          <li class="polaroid"><img class="shot" src="assets/photos/misty-street-at-night.jpg" alt="A quiet, misty street at night under street lights" data-i18n-alt="alt5" width="480" height="640" loading="lazy" decoding="async" /></li>
               </ul>
             </section>
           </main>
@@ -155,6 +179,6 @@
         </footer>
       </div>
     </div>
-    <script src="js/site.js"></script>
+    <script src="js/site.js?v=3"></script>
   </body>
 </html>
