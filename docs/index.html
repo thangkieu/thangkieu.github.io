@@ -27,7 +27,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/site.css?v=3" />
+    <link rel="stylesheet" href="css/site.css?v=4" />
     <script>
       !(function (e, t, a, n) {
         (e[n] = e[n] || []), e[n].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
@@ -140,12 +140,15 @@
                   <span class="tag" data-i18n="volTag1">Community garden</span>
                   <h3>Sky Garden @ Jurong Central Zone D</h3>
                   <p class="desc" data-i18n="vol1">A community garden in Jurong where I help look after the plants with other volunteers. Time with soil and leaves is my favourite way to switch off from screens.</p>
-                  <!-- Sky Garden photos: put 480x640 (3:4) JPEGs in docs/assets/photos/ and replace each <div class="pic"> with
-                       <img class="pic" src="assets/photos/NAME.jpg" alt="what it shows" width="480" height="640" loading="lazy" /> -->
                   <div class="pics">
-                    <div class="pic" role="img" aria-label="Sky Garden photo coming soon"></div>
-                    <div class="pic" role="img" aria-label="Sky Garden photo coming soon"></div>
-                    <div class="pic" role="img" aria-label="Sky Garden photo coming soon"></div>
+                    <div class="pic-row">
+                      <img class="pic" style="--r: 1" src="assets/photos/sky-garden-greens.jpg" data-i18n-alt="volAlt1" alt="Me in a straw hat holding fresh greens at the garden" width="600" height="600" loading="lazy" />
+                      <img class="pic" style="--r: 1.3333" src="assets/photos/sky-garden-volunteers.jpg" data-i18n-alt="volAlt2" alt="Volunteers in matching shirts with vegetables from the garden" width="800" height="600" loading="lazy" />
+                    </div>
+                    <figure class="pic-wide">
+                      <img class="pic" src="assets/photos/sky-garden-harvest.jpg" data-i18n-alt="volAlt3" alt="A big group of gardeners behind a table of harvested vegetables" width="1200" height="676" loading="lazy" />
+                      <figcaption class="credit" data-i18n="volCredit">Harvest photo by Richard Ashworth</figcaption>
+                    </figure>
                   </div>
                 </article>
                 <article class="vol meals">
@@ -179,6 +182,6 @@
         </footer>
       </div>
     </div>
-    <script src="js/site.js?v=3"></script>
+    <script src="js/site.js?v=4"></script>
   </body>
 </html>

@@ -37,6 +37,10 @@
       vol1: "A community garden in Jurong where I help look after the plants with other volunteers. Time with soil and leaves is my favourite way to switch off from screens.",
       volTag2: "Community meals",
       vol2: "I volunteer with Meals on Wheels, which brings meals to people who find it hard to get out and about.",
+      volAlt1: "Me in a straw hat holding fresh greens at the garden",
+      volAlt2: "Volunteers in matching shirts with vegetables from the garden",
+      volAlt3: "A big group of gardeners behind a table of harvested vegetables",
+      volCredit: "Harvest photo by Richard Ashworth",
       langLabel: "Language",
       toDark: "Switch to dark theme",
       toLight: "Switch to light theme"
@@ -78,6 +82,10 @@
       vol1: "Một khu vườn cộng đồng ở Jurong, nơi mình cùng các tình nguyện viên khác chăm sóc cây. Ngồi với đất và lá là cách mình thích nhất để tạm rời màn hình.",
       volTag2: "Bữa ăn cộng đồng",
       vol2: "Mình làm tình nguyện cho Meals on Wheels, chương trình mang bữa ăn đến những người khó tự ra ngoài.",
+      volAlt1: "Mình đội nón rơm, cầm bó rau tươi ở vườn",
+      volAlt2: "Các tình nguyện viên mặc áo đồng phục cùng rau củ từ vườn",
+      volAlt3: "Một nhóm đông người làm vườn bên bàn rau củ vừa thu hoạch",
+      volCredit: "Ảnh mùa thu hoạch: Richard Ashworth",
       langLabel: "Ngôn ngữ",
       toDark: "Chuyển sang giao diện tối",
       toLight: "Chuyển sang giao diện sáng"
