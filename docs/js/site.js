@@ -26,6 +26,11 @@
       tags4: "Lunar calendar / Workers / Email",
       lens: "Through my lens",
       earlier: "Earlier: Tiki.vn, 2359Media, NauStudio, Thi Kệ",
+      alt1: "White daisies in a garden bed",
+      alt2: "Taipei 101 seen between trees through a round metal arch",
+      alt3: "A lit bus stop at night with one person waiting on the bench",
+      alt4: "The Supertrees at Gardens by the Bay lit up red at night",
+      alt5: "A quiet, misty street at night under street lights",
       langLabel: "Language",
       toDark: "Switch to dark theme",
       toLight: "Switch to light theme"
@@ -56,6 +61,11 @@
       tags4: "Âm lịch / Workers / Email",
       lens: "Qua ống kính của mình",
       earlier: "Trước đây: Tiki.vn, 2359Media, NauStudio, Thi Kệ",
+      alt1: "Hoa cúc trắng trong bồn hoa",
+      alt2: "Toà tháp Taipei 101 nhìn qua hàng cây và một vòm kim loại tròn",
+      alt3: "Trạm xe buýt sáng đèn ban đêm, có một người ngồi chờ trên ghế",
+      alt4: "Những cây Supertree ở Gardens by the Bay rực đỏ về đêm",
+      alt5: "Con phố vắng, mờ sương dưới ánh đèn đường ban đêm",
       langLabel: "Ngôn ngữ",
       toDark: "Chuyển sang giao diện tối",
       toLight: "Chuyển sang giao diện sáng"
@@ -74,6 +84,11 @@
     for (var i = 0; i < nodes.length; i++) {
       var key = nodes[i].getAttribute("data-i18n");
       if (t[key] != null) nodes[i].textContent = t[key];
+    }
+    var alts = document.querySelectorAll("[data-i18n-alt]");
+    for (var k = 0; k < alts.length; k++) {
+      var altKey = alts[k].getAttribute("data-i18n-alt");
+      if (t[altKey] != null) alts[k].setAttribute("alt", t[altKey]);
     }
     var buttons = document.querySelectorAll("[data-lang]");
     for (var j = 0; j < buttons.length; j++) {
