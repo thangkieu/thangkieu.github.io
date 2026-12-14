@@ -51,6 +51,10 @@
       s2Alt: "The chat screen: a verified contact, a short conversation, a blurred photo to press and hold, and the message box at the bottom",
       s3Alt: "The daily email: three book highlights, each with Again, Good, Easy and Favourite buttons",
       s4Alt: "The reminder email: a calendar page for the 15th of the 11th lunar month, the coming Buddhist holy days and the next vegetarian days",
+      p5: "Where did I put it?",
+      d5: "A second memory for where I put things. Snap a photo, tag the spot, and search for it later. Everything stays on the phone.",
+      m5: "When I put something away, I take a photo, give it a name and tag where it went, like Bedroom › Wardrobe. Later I search by name, place or note, and it understands similar words, so “adapter” finds “charger”. Anything left in one place for more than 6 months gets a “Still there?” nudge. It is designed with ADHD in mind, works offline, needs no account and keeps everything on the phone, with an optional encrypted backup to Google Drive.",
+      s5Alt: "The home screen: a search box, a “Still there?” nudge for an item put away 7 months ago, and a list of items with where each one is",
       langLabel: "Language",
       toDark: "Switch to dark theme",
       toLight: "Switch to light theme"
@@ -106,6 +110,10 @@
       s2Alt: "Màn hình chat: một người đã xác minh, một đoạn hội thoại ngắn, một ảnh bị làm mờ chờ nhấn giữ để xem, và ô nhập tin nhắn ở dưới",
       s3Alt: "Email hằng ngày: ba đoạn trích sách, mỗi đoạn có nút Again, Good, Easy và Favourite",
       s4Alt: "Email nhắc ăn chay: tờ lịch ngày rằm tháng 11 âm lịch, những ngày vía và ngày chay sắp tới",
+      p5: "Where did I put it?",
+      d5: "Bộ nhớ thứ hai cho đồ đạc mình cất đi. Chụp ảnh, gắn chỗ cất, cần thì tìm lại. Mọi thứ nằm trên điện thoại.",
+      m5: "Khi cất một món đồ, mình chụp ảnh, đặt tên và gắn chỗ cất, ví dụ Phòng ngủ › Tủ quần áo. Sau này chỉ cần tìm theo tên, chỗ cất hoặc ghi chú, và nó hiểu cả từ gần nghĩa, nên tìm “adapter” vẫn ra “charger”. Món nào nằm yên một chỗ hơn 6 tháng sẽ được hỏi lại “Vẫn còn ở đó chứ?”. Ứng dụng được thiết kế có tính đến ADHD, chạy offline, không cần tài khoản, mọi dữ liệu nằm trên điện thoại, và có thể sao lưu mã hoá lên Google Drive.",
+      s5Alt: "Màn hình chính: ô tìm kiếm, lời nhắc “Still there?” cho một món đã cất 7 tháng, và danh sách đồ kèm chỗ cất của từng món",
       langLabel: "Ngôn ngữ",
       toDark: "Chuyển sang giao diện tối",
       toLight: "Chuyển sang giao diện sáng"
