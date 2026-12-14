@@ -30,7 +30,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/site.css?v=6" />
+    <link rel="stylesheet" href="css/site.css?v=7" />
     <script>
       !(function (e, t, a, n) {
         (e[n] = e[n] || []), e[n].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
@@ -137,6 +137,19 @@
             <p class="tags" data-i18n="tags4">Lunar calendar / Workers / Email</p>
             <button type="button" class="card-btn more" data-open="pop4" aria-haspopup="dialog" data-i18n="more">See how it works</button>
           </article>
+          <article class="project">
+            <div class="head">
+              <span class="num n5">05</span>
+              <span class="private"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg><span data-i18n="private">PRIVATE</span></span>
+            </div>
+            <h3 data-i18n="p5">Where did I put it?</h3>
+            <p class="desc" data-i18n="d5">A second memory for where I put things. Snap a photo, tag the spot, and search for it later. Everything stays on the phone.</p>
+            <p class="tags">React / IndexedDB / PWA</p>
+            <div class="card-btns">
+              <button type="button" class="card-btn more" data-open="pop5" aria-haspopup="dialog" data-i18n="more">See how it works</button>
+              <a class="card-btn open" href="https://where.purrspective.uk/" target="_blank" rel="noopener" data-i18n="openApp">Open the app ↗</a>
+            </div>
+          </article>
               </div>
         <dialog class="pop" id="pop2" aria-labelledby="pop2-title">
           <div class="pop-inner">
@@ -173,6 +186,19 @@
             <p class="pop-desc" data-i18n="m4">The evening before each vegetarian day on the Vietnamese lunar calendar, it sends me a reminder laid out like a page from a lunar calendar, with the coming Buddhist holy days and the next few vegetarian days. I choose how many days a month I keep, and whether it comes by Telegram, email or both.</p>
             <figure class="pop-shot">
               <img src="assets/projects/lunar-reminder.jpg" width="1120" height="1804" loading="lazy" decoding="async" alt="The reminder email: a calendar page for the 15th of the 11th lunar month, the coming Buddhist holy days and the next vegetarian days" data-i18n-alt="s4Alt" />
+              <figcaption data-i18n="fromDesign">A screen from the current version.</figcaption>
+            </figure>
+          </div>
+        </dialog>
+        <dialog class="pop" id="pop5" aria-labelledby="pop5-title">
+          <div class="pop-inner">
+            <div class="pop-head">
+              <h3 id="pop5-title" data-i18n="p5">Where did I put it?</h3>
+              <button type="button" class="pop-close" data-close aria-label="Close" data-i18n-label="close"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
+            </div>
+            <p class="pop-desc" data-i18n="m5">When I put something away, I take a photo, give it a name and tag where it went, like Bedroom › Wardrobe. Later I search by name, place or note, and it understands similar words, so “adapter” finds “charger”. Anything left in one place for more than 6 months gets a “Still there?” nudge. It is designed with ADHD in mind, works offline, needs no account and keeps everything on the phone, with an optional encrypted backup to Google Drive.</p>
+            <figure class="pop-shot phone">
+              <img src="assets/projects/where-did-i-put-it.jpg" width="780" height="1688" loading="lazy" decoding="async" alt="The home screen: a search box, a “Still there?” nudge for an item put away 7 months ago, and a list of items with where each one is" data-i18n-alt="s5Alt" />
               <figcaption data-i18n="fromDesign">A screen from the current version.</figcaption>
             </figure>
           </div>
@@ -228,6 +254,6 @@
         </footer>
       </div>
     </div>
-    <script src="js/site.js?v=6"></script>
+    <script src="js/site.js?v=7"></script>
   </body>
 </html>
