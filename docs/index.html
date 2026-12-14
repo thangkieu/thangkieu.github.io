@@ -30,7 +30,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/site.css?v=4" />
+    <link rel="stylesheet" href="css/site.css?v=5" />
     <script>
       !(function (e, t, a, n) {
         (e[n] = e[n] || []), e[n].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
@@ -105,6 +105,7 @@
             <h3>Markdown Preview</h3>
             <p class="desc" data-i18n="d1">Paste markdown, edit it like a Notion page, and copy it back out as clean markdown. Nothing leaves your browser.</p>
             <p class="tags">React 19 / Tiptap / IndexedDB</p>
+            <a class="card-btn open" href="https://markdown.purrspective.uk/" target="_blank" rel="noopener" data-i18n="openApp">Open the app ↗</a>
           </article>
           <article class="project">
             <div class="head">
@@ -114,6 +115,7 @@
             <h3 data-i18n="p2">Encrypted messenger</h3>
             <p class="desc" data-i18n="d2">A private one-to-one chat. End-to-end encrypted, joined by invite link, and every message disappears after 24 hours.</p>
             <p class="tags">Web Crypto / Durable Objects / PWA</p>
+            <button type="button" class="card-btn more" data-open="pop2" aria-haspopup="dialog" data-i18n="more">See how it works</button>
           </article>
           <article class="project">
             <div class="head">
@@ -123,6 +125,7 @@
             <h3 data-i18n="p3">Daily highlights bot</h3>
             <p class="desc" data-i18n="d3">Sends me a few book highlights on Telegram every day, with spaced repetition. My own little Readwise.</p>
             <p class="tags">Workers / R2 / Telegram API</p>
+            <button type="button" class="card-btn more" data-open="pop3" aria-haspopup="dialog" data-i18n="more">See how it works</button>
           </article>
           <article class="project">
             <div class="head">
@@ -132,8 +135,48 @@
             <h3 data-i18n="p4">Lunar vegetarian reminder</h3>
             <p class="desc" data-i18n="d4">Reminds me the evening before each vegetarian day on the Vietnamese lunar calendar, by Telegram or email.</p>
             <p class="tags" data-i18n="tags4">Lunar calendar / Workers / Email</p>
+            <button type="button" class="card-btn more" data-open="pop4" aria-haspopup="dialog" data-i18n="more">See how it works</button>
           </article>
               </div>
+        <dialog class="pop" id="pop2" aria-labelledby="pop2-title">
+          <div class="pop-inner">
+            <div class="pop-head">
+              <h3 id="pop2-title" data-i18n="p2">Encrypted messenger</h3>
+              <button type="button" class="pop-close" data-close aria-label="Close" data-i18n-label="close"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
+            </div>
+            <p class="pop-desc" data-i18n="m2">A private chat for two people. Messages are encrypted on your device before they are sent, you join a chat with an invite link, and every message and photo clears itself after 24 hours. Photos stay blurred until you press and hold them, and it installs on your home screen like an app.</p>
+            <figure class="pop-shot phone">
+              <img src="assets/projects/messenger.jpg" width="780" height="1688" loading="lazy" decoding="async" alt="Design of the chat screen: a short conversation, a blurred photo to press and hold, and the message box at the bottom" data-i18n-alt="s2Alt" />
+              <figcaption data-i18n="fromDesign">A screen from my design for it.</figcaption>
+            </figure>
+          </div>
+        </dialog>
+        <dialog class="pop" id="pop3" aria-labelledby="pop3-title">
+          <div class="pop-inner">
+            <div class="pop-head">
+              <h3 id="pop3-title" data-i18n="p3">Daily highlights bot</h3>
+              <button type="button" class="pop-close" data-close aria-label="Close" data-i18n-label="close"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
+            </div>
+            <p class="pop-desc" data-i18n="m3">Every morning it sends me a few highlights from books I have read. I tap Again, Good or Easy to decide when each one comes back, so the ideas I care about stay with me. It comes by Telegram or email.</p>
+            <figure class="pop-shot">
+              <img src="assets/projects/highlights.jpg" width="1120" height="1393" loading="lazy" decoding="async" alt="Design of the daily email: three book highlights, each with Again, Good and Easy buttons" data-i18n-alt="s3Alt" />
+              <figcaption data-i18n="fromDesign">A screen from my design for it.</figcaption>
+            </figure>
+          </div>
+        </dialog>
+        <dialog class="pop" id="pop4" aria-labelledby="pop4-title">
+          <div class="pop-inner">
+            <div class="pop-head">
+              <h3 id="pop4-title" data-i18n="p4">Lunar vegetarian reminder</h3>
+              <button type="button" class="pop-close" data-close aria-label="Close" data-i18n-label="close"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
+            </div>
+            <p class="pop-desc" data-i18n="m4">The evening before each vegetarian day on the Vietnamese lunar calendar, it sends me a reminder with the lunar date and the next few vegetarian days. I choose how many days a month I keep, and whether it comes by Telegram, email or both.</p>
+            <figure class="pop-shot">
+              <img src="assets/projects/lunar-reminder.jpg" width="1120" height="1191" loading="lazy" decoding="async" alt="Design of the reminder email: the 15th of the 11th lunar month and the next three vegetarian days" data-i18n-alt="s4Alt" />
+              <figcaption data-i18n="fromDesign">A screen from my design for it.</figcaption>
+            </figure>
+          </div>
+        </dialog>
             </section>
 
             <section class="section" id="volunteering" aria-labelledby="volunteering-title">
@@ -185,6 +228,6 @@
         </footer>
       </div>
     </div>
-    <script src="js/site.js?v=4"></script>
+    <script src="js/site.js?v=5"></script>
   </body>
 </html>

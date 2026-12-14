@@ -41,6 +41,16 @@
       volAlt2: "Volunteers in matching shirts with vegetables from the garden",
       volAlt3: "A big group of gardeners behind a table of harvested vegetables",
       volCredit: "Harvest photo by Richard Ashworth",
+      openApp: "Open the app ↗",
+      more: "See how it works",
+      close: "Close",
+      fromDesign: "A screen from my design for it.",
+      m2: "A private chat for two people. Messages are encrypted on your device before they are sent, you join a chat with an invite link, and every message and photo clears itself after 24 hours. Photos stay blurred until you press and hold them, and it installs on your home screen like an app.",
+      m3: "Every morning it sends me a few highlights from books I have read. I tap Again, Good or Easy to decide when each one comes back, so the ideas I care about stay with me. It comes by Telegram or email.",
+      m4: "The evening before each vegetarian day on the Vietnamese lunar calendar, it sends me a reminder with the lunar date and the next few vegetarian days. I choose how many days a month I keep, and whether it comes by Telegram, email or both.",
+      s2Alt: "Design of the chat screen: a short conversation, a blurred photo to press and hold, and the message box at the bottom",
+      s3Alt: "Design of the daily email: three book highlights, each with Again, Good and Easy buttons",
+      s4Alt: "Design of the reminder email: the 15th of the 11th lunar month and the next three vegetarian days",
       langLabel: "Language",
       toDark: "Switch to dark theme",
       toLight: "Switch to light theme"
@@ -86,6 +96,16 @@
       volAlt2: "Các tình nguyện viên mặc áo đồng phục cùng rau củ từ vườn",
       volAlt3: "Một nhóm đông người làm vườn bên bàn rau củ vừa thu hoạch",
       volCredit: "Ảnh mùa thu hoạch: Richard Ashworth",
+      openApp: "Mở ứng dụng ↗",
+      more: "Xem cách hoạt động",
+      close: "Đóng",
+      fromDesign: "Một màn hình trong bản thiết kế của mình.",
+      m2: "Ứng dụng chat riêng tư cho hai người. Tin nhắn được mã hoá ngay trên máy trước khi gửi, vào cuộc trò chuyện bằng đường link mời, và mọi tin nhắn lẫn ảnh tự xoá sau 24 giờ. Ảnh được làm mờ cho tới khi nhấn giữ để xem, và có thể cài lên màn hình chính như một ứng dụng.",
+      m3: "Mỗi sáng gửi cho mình vài đoạn trích từ những cuốn sách đã đọc. Mình bấm Again, Good hoặc Easy để chọn khi nào đoạn đó quay lại, nhờ vậy những ý hay được nhớ lâu. Nhận qua Telegram hoặc email.",
+      m4: "Tối trước mỗi ngày ăn chay theo âm lịch Việt Nam, gửi cho mình lời nhắc kèm ngày âm và vài ngày chay sắp tới. Mình chọn ăn chay mấy ngày mỗi tháng, và nhận qua Telegram, email hoặc cả hai.",
+      s2Alt: "Thiết kế màn hình chat: một đoạn hội thoại ngắn, một ảnh bị làm mờ chờ nhấn giữ để xem, và ô nhập tin nhắn ở dưới",
+      s3Alt: "Thiết kế email hằng ngày: ba đoạn trích sách, mỗi đoạn có nút Again, Good và Easy",
+      s4Alt: "Thiết kế email nhắc ăn chay: ngày 15 tháng 11 âm lịch và ba ngày chay sắp tới",
       langLabel: "Ngôn ngữ",
       toDark: "Chuyển sang giao diện tối",
       toLight: "Chuyển sang giao diện sáng"
@@ -109,6 +129,11 @@
     for (var k = 0; k < alts.length; k++) {
       var altKey = alts[k].getAttribute("data-i18n-alt");
       if (t[altKey] != null) alts[k].setAttribute("alt", t[altKey]);
+    }
+    var labels = document.querySelectorAll("[data-i18n-label]");
+    for (var m = 0; m < labels.length; m++) {
+      var labelKey = labels[m].getAttribute("data-i18n-label");
+      if (t[labelKey] != null) labels[m].setAttribute("aria-label", t[labelKey]);
     }
     var buttons = document.querySelectorAll("[data-lang]");
     for (var j = 0; j < buttons.length; j++) {
@@ -137,6 +162,28 @@
     updateThemeLabel();
   }
 
+  // Project popups: native <dialog> gives Esc to close and keeps focus inside.
+  var lastOpener = null;
+  function openPop(pop, opener) {
+    if (!pop) return;
+    lastOpener = opener;
+    if (typeof pop.showModal === "function") pop.showModal();
+    else pop.setAttribute("open", "");
+    var close = pop.querySelector("[data-close]");
+    if (close) close.focus();
+  }
+  function closePop(pop) {
+    if (typeof pop.close === "function") pop.close();
+    else { pop.removeAttribute("open"); if (lastOpener) lastOpener.focus(); }
+  }
+  var pops = document.querySelectorAll("dialog.pop");
+  for (var q = 0; q < pops.length; q++) {
+    pops[q].addEventListener("close", function () {
+      if (lastOpener) lastOpener.focus();
+      lastOpener = null;
+    });
+  }
+
   // Language: saved choice, else the browser's language, else English.
   var savedLang = read("lang");
   var browserLang = (navigator.language || "en").toLowerCase();
@@ -153,6 +200,16 @@
       var lang = langBtn.getAttribute("data-lang");
       setLang(lang);
       store("lang", lang);
+      return;
+    }
+    var opener = e.target.closest("[data-open]");
+    if (opener) {
+      openPop(document.getElementById(opener.getAttribute("data-open")), opener);
+      return;
+    }
+    var pop = e.target.closest("dialog.pop");
+    if (pop && (e.target.closest("[data-close]") || e.target === pop)) {
+      closePop(pop);
       return;
     }
     if (e.target.closest(".theme-btn")) {
