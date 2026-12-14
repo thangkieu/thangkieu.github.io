@@ -160,6 +160,49 @@ img { display: block; max-width: 100%; }
 .project h3 { font: 700 24px/28px var(--display); }
 .project .desc { font-size: 15px; line-height: 22px; color: var(--muted); }
 .project .tags { font-size: 12px; font-weight: 600; }
+.card-btn {
+  align-self: flex-start; margin-top: 4px; min-height: 44px; padding: 0 16px;
+  display: inline-flex; align-items: center; font: 700 14px/1 var(--display); color: var(--tile-ink);
+  border: 2px solid var(--line); border-radius: 12px; box-shadow: 3px 3px 0 var(--line);
+  cursor: pointer; text-decoration: none; transition: transform .12s, box-shadow .12s;
+}
+.card-btn.open { background: var(--mint); }
+.card-btn.more { background: var(--sun); }
+.card-btn:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--line); }
+.card-btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--line); }
+.card-btn:focus-visible, .pop-close:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
+
+/* Project popups */
+html:has(dialog.pop[open]) { overflow: hidden; }
+.pop {
+  margin: auto; padding: 0; width: min(560px, calc(100vw - 32px)); max-height: calc(100dvh - 32px);
+  background: var(--surface); color: var(--ink); border: 2px solid var(--line);
+  border-radius: 24px; box-shadow: 8px 8px 0 var(--line); overflow: auto; overscroll-behavior: contain;
+}
+.pop::backdrop { background: rgb(7 59 76 / 0.6); }
+.pop-inner { padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+.pop-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.pop-head h3 { font: 700 28px/32px var(--display); letter-spacing: -0.02em; padding-top: 6px; }
+.pop-close {
+  flex: none; width: 44px; height: 44px; display: grid; place-items: center; cursor: pointer;
+  color: var(--ink); background: var(--surface); border: 2px solid var(--line); border-radius: 50%;
+}
+.pop-desc { font-size: 16px; line-height: 24px; color: var(--muted); }
+.pop-shot {
+  margin: 0; display: flex; flex-direction: column; align-items: center; gap: 8px;
+  background: var(--slot); border: 2px solid var(--line); border-radius: 16px; padding: 16px;
+}
+.pop-shot img {
+  display: block; width: auto; max-width: 100%; height: auto; max-height: 62vh;
+  border-radius: 10px; border: 2px solid var(--line); background: var(--surface);
+}
+.pop-shot.phone img { border-radius: 22px; }
+.pop-shot figcaption { font-size: 12px; color: var(--muted); text-align: center; }
+@media (min-width: 860px) {
+  .pop-inner { padding: 28px; gap: 16px; }
+  .pop-head h3 { font-size: 34px; line-height: 38px; }
+}
+@media (prefers-reduced-motion: reduce) { .card-btn { transition: none; } }
 
 /* Photos: scrolling strip on phones, wrapping row on wide screens */
 .photos {
