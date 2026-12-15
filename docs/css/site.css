@@ -153,6 +153,7 @@ img { display: block; max-width: 100%; }
 .num.n1 { background: var(--sky); } .num.n2 { background: var(--rose); }
 .num.n3 { background: var(--mint); } .num.n4 { background: var(--coral); }
 .num.n5 { background: var(--sun); }
+.num.n6 { background: var(--sky); } .num.n7 { background: var(--rose); }
 .code-link {
   font-size: 13px; font-weight: 600; min-height: 44px; display: flex; align-items: center;
   text-decoration: underline; text-underline-offset: 3px;
