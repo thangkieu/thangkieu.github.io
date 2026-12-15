@@ -30,7 +30,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/site.css?v=8" />
+    <link rel="stylesheet" href="css/site.css?v=9" />
     <!-- Google Analytics (GA4), same property as Where did I put it -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-735LK73RZH"></script>
     <script>
@@ -161,6 +161,26 @@
               <a class="card-btn open" href="https://where.purrspective.uk/" target="_blank" rel="noopener" data-i18n="openApp">Open the app ↗</a>
             </div>
           </article>
+          <article class="project">
+            <div class="head">
+              <span class="num n6">06</span>
+              <span class="private"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg><span data-i18n="private">PRIVATE</span></span>
+            </div>
+            <h3>Purrdo</h3>
+            <p class="desc" data-i18n="d6">A to-do app for Android with reminders and two home-screen widgets. Everything stays on the phone.</p>
+            <p class="tags">Kotlin / Jetpack Compose / Room</p>
+            <button type="button" class="card-btn more" data-open="pop6" aria-haspopup="dialog" data-i18n="more">See how it works</button>
+          </article>
+          <article class="project">
+            <div class="head">
+              <span class="num n7">07</span>
+              <span class="private"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg><span data-i18n="private">PRIVATE</span></span>
+            </div>
+            <h3>Kopi Shift</h3>
+            <p class="desc" data-i18n="d7">A 90-second game about running a hawker drinks stall. Work out kopitiam orders like Teh-C siew dai peng, add milk, sugar and ice, and pour to the line.</p>
+            <p class="tags">TypeScript / Vite / PWA</p>
+            <button type="button" class="card-btn more" data-open="pop7" aria-haspopup="dialog" data-i18n="more">See how it works</button>
+          </article>
               </div>
         <dialog class="pop" id="pop2" aria-labelledby="pop2-title">
           <div class="pop-inner">
@@ -210,6 +230,32 @@
             <p class="pop-desc" data-i18n="m5">When I put something away, I take a photo, give it a name and tag where it went, like Bedroom › Wardrobe. Later I search by name, place or note, and it understands similar words, so “adapter” finds “charger”. Anything left in one place for more than 6 months gets a “Still there?” nudge. It is designed with ADHD in mind, works offline, needs no account and keeps everything on the phone, with an optional encrypted backup to Google Drive.</p>
             <figure class="pop-shot phone">
               <img src="assets/projects/where-did-i-put-it.jpg" width="780" height="1688" loading="lazy" decoding="async" alt="The home screen: a search box, a “Still there?” nudge for an item put away 7 months ago, and a list of items with where each one is" data-i18n-alt="s5Alt" />
+              <figcaption data-i18n="fromDesign">A screen from the current version.</figcaption>
+            </figure>
+          </div>
+        </dialog>
+        <dialog class="pop" id="pop6" aria-labelledby="pop6-title">
+          <div class="pop-inner">
+            <div class="pop-head">
+              <h3 id="pop6-title">Purrdo</h3>
+              <button type="button" class="pop-close" data-close aria-label="Close" data-i18n-label="close"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
+            </div>
+            <p class="pop-desc" data-i18n="m6">Tasks have dates, times and reminders, and I can mark one done or snooze it for 10 minutes right from the notification. I make my own lists and pick the app's colour. With Ramble, I talk or type everything on my mind and Purrdo turns it into tasks, using on-device AI on phones that have Gemini Nano and simple rules on others. Two home-screen widgets show today's progress and let me tick tasks off. It needs no account, and the tasks stay on the phone.</p>
+            <figure class="pop-shot phone">
+              <img src="assets/projects/purrdo.jpg" width="780" height="1688" loading="lazy" decoding="async" alt="The Today screen: a progress ring showing 2 of 5 done, filter chips, three open tasks with their lists and times, and two done tasks" data-i18n-alt="s6Alt" />
+              <figcaption data-i18n="fromDesign">A screen from the current version.</figcaption>
+            </figure>
+          </div>
+        </dialog>
+        <dialog class="pop" id="pop7" aria-labelledby="pop7-title">
+          <div class="pop-inner">
+            <div class="pop-head">
+              <h3 id="pop7-title">Kopi Shift</h3>
+              <button type="button" class="pop-close" data-close aria-label="Close" data-i18n-label="close"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
+            </div>
+            <p class="pop-desc" data-i18n="m7">Customers call their orders in kopitiam lingo, from Kopi-O kosong to Yuan yang. I tap in milk, sugar and ice, hold Kopi or Teh to pour up to the red line, and serve. A wrong drink, or a customer who walks off, is a strike, and three strikes close the stall. Perfect pours in a row raise the multiplier, the last 20 seconds are rush hour, and there is a practice mode with no clock. It plays on a phone or a computer and can be installed to play offline.</p>
+            <figure class="pop-shot phone">
+              <img src="assets/projects/kopi-shift.jpg" width="780" height="1688" loading="lazy" decoding="async" alt="The start screen: how to play in four steps, with buttons to start a shift, practise, read the lingo card or turn on the Christmas look" data-i18n-alt="s7Alt" />
               <figcaption data-i18n="fromDesign">A screen from the current version.</figcaption>
             </figure>
           </div>
@@ -265,6 +311,6 @@
         </footer>
       </div>
     </div>
-    <script src="js/site.js?v=8"></script>
+    <script src="js/site.js?v=9"></script>
   </body>
 </html>
