@@ -30,7 +30,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/site.css?v=9" />
+    <link rel="stylesheet" href="css/site.css?v=10" />
     <!-- Google Analytics (GA4), same property as Where did I put it -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-735LK73RZH"></script>
     <script>
@@ -179,7 +179,10 @@
             <h3>Kopi Shift</h3>
             <p class="desc" data-i18n="d7">A 90-second game about running a hawker drinks stall. Work out kopitiam orders like Teh-C siew dai peng, add milk, sugar and ice, and pour to the line.</p>
             <p class="tags">TypeScript / Vite / PWA</p>
-            <button type="button" class="card-btn more" data-open="pop7" aria-haspopup="dialog" data-i18n="more">See how it works</button>
+            <div class="card-btns">
+              <button type="button" class="card-btn more" data-open="pop7" aria-haspopup="dialog" data-i18n="more">See how it works</button>
+              <a class="card-btn open" href="https://kopi.purrspective.uk/" target="_blank" rel="noopener" data-i18n="playGame">Play the game ↗</a>
+            </div>
           </article>
               </div>
         <dialog class="pop" id="pop2" aria-labelledby="pop2-title">
@@ -253,9 +256,9 @@
               <h3 id="pop7-title">Kopi Shift</h3>
               <button type="button" class="pop-close" data-close aria-label="Close" data-i18n-label="close"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
             </div>
-            <p class="pop-desc" data-i18n="m7">Customers call their orders in kopitiam lingo, from Kopi-O kosong to Yuan yang. I tap in milk, sugar and ice, hold Kopi or Teh to pour up to the red line, and serve. A wrong drink, or a customer who walks off, is a strike, and three strikes close the stall. Perfect pours in a row raise the multiplier, the last 20 seconds are rush hour, and there is a practice mode with no clock. It plays on a phone or a computer and can be installed to play offline.</p>
+            <p class="pop-desc" data-i18n="m7">Customers call their orders in kopitiam lingo, from Kopi-O kosong to Yuan yang. I tap in milk, sugar and ice, hold Coffee or Tea to pour up to the red line, and serve. A wrong drink, or a customer who walks off, is a strike, and three strikes close the stall. Perfect pours in a row raise the multiplier, the last 20 seconds are rush hour, and there is a practice mode with no clock. Easy, Medium and Hard levels decide how many hints the glass gives. It plays on a phone or a computer and can be installed to play offline.</p>
             <figure class="pop-shot phone">
-              <img src="assets/projects/kopi-shift.jpg" width="780" height="1688" loading="lazy" decoding="async" alt="The start screen: how to play in four steps, with buttons to start a shift, practise, read the lingo card or turn on the Christmas look" data-i18n-alt="s7Alt" />
+              <img src="assets/projects/kopi-shift.jpg?v=2" width="780" height="1688" loading="lazy" decoding="async" alt="The start screen: how to play in four steps, with buttons to pick a level, start a shift, practise or open Settings" data-i18n-alt="s7Alt" />
               <figcaption data-i18n="fromDesign">A screen from the current version.</figcaption>
             </figure>
           </div>
@@ -311,6 +314,6 @@
         </footer>
       </div>
     </div>
-    <script src="js/site.js?v=9"></script>
+    <script src="js/site.js?v=10"></script>
   </body>
 </html>
