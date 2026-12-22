@@ -30,7 +30,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/site.css?v=10" />
+    <link rel="stylesheet" href="css/site.css?v=11" />
     <!-- Google Analytics (GA4), same property as Where did I put it -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-735LK73RZH"></script>
     <script>
@@ -107,6 +107,22 @@
           <main class="main">
             <section class="section" id="projects" aria-labelledby="projects-title">
               <h2 id="projects-title" data-i18n="built">Little things I've made</h2>
+              <article class="suite">
+                <img class="suite-cat" src="assets/purrspective/cat.png" alt="" width="230" height="240" />
+                <div class="suite-text">
+                  <h3>Purrspective</h3>
+                  <p class="desc" data-i18n="suite">The home for my small apps: a kopitiam game, a bill splitter, a to-do list and more, all in one place.</p>
+                  <a class="card-btn open" href="https://purrspective.uk/" target="_blank" rel="noopener" data-i18n="suiteOpen">Visit purrspective.uk ↗</a>
+                </div>
+                <div class="suite-next">
+                  <p class="suite-label" data-i18n="suiteNext">In progress</p>
+                  <ul>
+                    <li><a href="https://purrspective.uk/#purrlook" target="_blank" rel="noopener"><img src="assets/purrspective/purrlook.png" alt="" width="28" height="28" loading="lazy" />Purrlook</a></li>
+                    <li><a href="https://purrspective.uk/#purrlight" target="_blank" rel="noopener"><img src="assets/purrspective/purrlight.png" alt="" width="28" height="28" loading="lazy" />Purrlight</a></li>
+                    <li><a href="https://purrspective.uk/#journal" target="_blank" rel="noopener"><img src="assets/purrspective/journal.png" alt="" width="28" height="28" loading="lazy" />Purr Journal</a></li>
+                  </ul>
+                </div>
+              </article>
               <div class="projects">
           <article class="project">
             <div class="head">
@@ -183,6 +199,15 @@
               <button type="button" class="card-btn more" data-open="pop7" aria-haspopup="dialog" data-i18n="more">See how it works</button>
               <a class="card-btn open" href="https://kopi.purrspective.uk/" target="_blank" rel="noopener" data-i18n="playGame">Play the game ↗</a>
             </div>
+          </article>
+          <article class="project">
+            <div class="head">
+              <span class="num n8">08</span>
+            </div>
+            <h3>Purr Bills</h3>
+            <p class="desc" data-i18n="d8">Split a bill at the table. Friends open a link, tick what they ate, and see their share with service charge and GST. No sign-up for them.</p>
+            <p class="tags" data-i18n="tags8">Web app / PayNow QR / Voice input</p>
+            <a class="card-btn open" href="https://bills.purrspective.uk/" target="_blank" rel="noopener" data-i18n="openApp">Open the app ↗</a>
           </article>
               </div>
         <dialog class="pop" id="pop2" aria-labelledby="pop2-title">
@@ -314,6 +339,6 @@
         </footer>
       </div>
     </div>
-    <script src="js/site.js?v=10"></script>
+    <script src="js/site.js?v=11"></script>
   </body>
 </html>

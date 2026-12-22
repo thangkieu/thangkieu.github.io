@@ -62,6 +62,11 @@
       d7: "A 90-second game about running a hawker drinks stall. Work out kopitiam orders like Teh-C siew dai peng, add milk, sugar and ice, and pour to the line.",
       m7: "Customers call their orders in kopitiam lingo, from Kopi-O kosong to Yuan yang. I tap in milk, sugar and ice, hold Coffee or Tea to pour up to the red line, and serve. A wrong drink, or a customer who walks off, is a strike, and three strikes close the stall. Perfect pours in a row raise the multiplier, the last 20 seconds are rush hour, and there is a practice mode with no clock. Easy, Medium and Hard levels decide how many hints the glass gives. It plays on a phone or a computer and can be installed to play offline.",
       s7Alt: "The start screen: how to play in four steps, with buttons to pick a level, start a shift, practise or open Settings",
+      suite: "The home for my small apps: a kopitiam game, a bill splitter, a to-do list and more, all in one place.",
+      suiteOpen: "Visit purrspective.uk ↗",
+      suiteNext: "In progress",
+      d8: "Split a bill at the table. Friends open a link, tick what they ate, and see their share with service charge and GST. No sign-up for them.",
+      tags8: "Web app / PayNow QR / Voice input",
       langLabel: "Language",
       toDark: "Switch to dark theme",
       toLight: "Switch to light theme"
@@ -128,6 +133,11 @@
       d7: "Trò chơi 90 giây làm quầy nước ở hawker centre. Hiểu đúng món gọi kiểu kopitiam như Teh-C siew dai peng, thêm sữa, đường, đá và rót tới vạch.",
       m7: "Khách gọi món bằng tiếng lóng kopitiam, từ Kopi-O kosong đến Yuan yang. Mình bấm thêm sữa, đường, đá, giữ Coffee hoặc Tea để rót tới vạch đỏ rồi phục vụ. Pha sai hoặc để khách bỏ đi là một lỗi, ba lỗi thì quầy đóng cửa. Rót chuẩn liên tiếp sẽ tăng hệ số điểm, 20 giây cuối là giờ cao điểm, và có chế độ luyện tập không tính giờ. Ba mức Dễ, Vừa và Khó quyết định ly nước gợi ý cho mình bao nhiêu. Chơi được trên điện thoại hoặc máy tính, và cài được để chơi offline.",
       s7Alt: "Màn hình bắt đầu: cách chơi trong bốn bước, cùng các nút chọn mức, bắt đầu ca, luyện tập hoặc mở Cài đặt",
+      suite: "Ngôi nhà chung cho các app nhỏ của mình: game quán kopitiam, app chia tiền, danh sách việc cần làm và nhiều nữa, gom về một chỗ.",
+      suiteOpen: "Ghé purrspective.uk ↗",
+      suiteNext: "Đang làm",
+      d8: "Chia tiền ngay tại bàn ăn. Bạn bè mở link, chọn món mình đã ăn và thấy phần của mình, gồm cả phí dịch vụ và GST. Bạn bè không cần đăng ký.",
+      tags8: "Web app / PayNow QR / Nhập bằng giọng nói",
       langLabel: "Ngôn ngữ",
       toDark: "Chuyển sang giao diện tối",
       toLight: "Chuyển sang giao diện sáng"
